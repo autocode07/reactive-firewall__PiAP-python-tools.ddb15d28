@@ -1,0 +1,30 @@
+#python
+# time - builtin - PSF licence
+# re - builtin - PSF licence?
+# subprocess - PSF licence
+# sphinx
+# argparse - builtin - PSF licence
+argparse>=1.4.0
+# argparse - builtin - PSF licence
+setuptools>=35.0.2
+# virtualenv - MIT
+virtualenv>=15.0.1
+# six - MIT
+six>=1.0.0
+# pgpy - BSD 3-Clause licensed
+#pgpy>=0.4.1
+tox>=2.7.0
+#py>=1.4.33
+pip>=8.2
+requests>=2.14.2
+# cryptography - Apache 2
+#cryptography>=1.2.3
+# pycrypto - MIT
+#pycrypto>=2.6.1
+urllib3>=1.13.1
+# ruamel.yaml - MIT
+#ruamel.yaml>=0.14.12
+# pyyaml - MIT
+#pyyaml>=3.12
+#-e git+https://github.com/reactive-firewall/PiAP-python-tools.git#egg=piaplib
+
